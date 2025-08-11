@@ -1,10 +1,10 @@
-package com.taskmanager.demo;
+package com.taskmanager.taskmanager;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
 
-@SpringBootTest
-class DemoApplicationTests {
+@SpringBootTest(classes = TaskmanagerApplication.class)
+class TaskmanagerApplicationTests {
 
 	@Test
 	void contextLoads() {
